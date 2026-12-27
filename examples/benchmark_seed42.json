@@ -1,0 +1,838 @@
+{
+  "seed": 42,
+  "count": 80,
+  "strategies": [
+    {
+      "method": "rule",
+      "mode": "rule",
+      "status": "evaluated",
+      "accuracy": 93.75,
+      "precision": 69.231,
+      "recall": 90.0,
+      "false_positives": 4,
+      "fpr": 5.714,
+      "runtime_ms": 87.279,
+      "peak_memory_kb": 620.809,
+      "confusion_matrix": {
+        "tp": 9,
+        "tn": 66,
+        "fp": 4,
+        "fn": 1
+      },
+      "flagged": 13,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "rule"
+      ]
+    },
+    {
+      "method": "statistical",
+      "mode": "statistical",
+      "status": "evaluated",
+      "accuracy": 95.0,
+      "precision": 100.0,
+      "recall": 60.0,
+      "false_positives": 0,
+      "fpr": 0.0,
+      "runtime_ms": 86.746,
+      "peak_memory_kb": 589.775,
+      "confusion_matrix": {
+        "tp": 6,
+        "tn": 70,
+        "fp": 0,
+        "fn": 4
+      },
+      "flagged": 6,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "statistical"
+      ]
+    },
+    {
+      "method": "isolation_forest",
+      "mode": "isolation_forest",
+      "status": "evaluated",
+      "accuracy": 92.5,
+      "precision": 75.0,
+      "recall": 60.0,
+      "false_positives": 2,
+      "fpr": 2.857,
+      "runtime_ms": 1239.51,
+      "peak_memory_kb": 607.962,
+      "confusion_matrix": {
+        "tp": 6,
+        "tn": 68,
+        "fp": 2,
+        "fn": 4
+      },
+      "flagged": 8,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "isolation_forest"
+      ]
+    },
+    {
+      "method": "lof",
+      "mode": "lof",
+      "status": "evaluated",
+      "accuracy": 92.5,
+      "precision": 75.0,
+      "recall": 60.0,
+      "false_positives": 2,
+      "fpr": 2.857,
+      "runtime_ms": 90.189,
+      "peak_memory_kb": 591.121,
+      "confusion_matrix": {
+        "tp": 6,
+        "tn": 68,
+        "fp": 2,
+        "fn": 4
+      },
+      "flagged": 8,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "lof"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "method": "rule",
+      "mode": "rule",
+      "status": "evaluated",
+      "accuracy": 93.75,
+      "precision": 69.231,
+      "recall": 90.0,
+      "false_positives": 4,
+      "fpr": 5.714,
+      "runtime_ms": 87.279,
+      "peak_memory_kb": 620.809,
+      "confusion_matrix": {
+        "tp": 9,
+        "tn": 66,
+        "fp": 4,
+        "fn": 1
+      },
+      "flagged": 13,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "rule"
+      ]
+    },
+    {
+      "method": "statistical",
+      "mode": "statistical",
+      "status": "evaluated",
+      "accuracy": 95.0,
+      "precision": 100.0,
+      "recall": 60.0,
+      "false_positives": 0,
+      "fpr": 0.0,
+      "runtime_ms": 86.746,
+      "peak_memory_kb": 589.775,
+      "confusion_matrix": {
+        "tp": 6,
+        "tn": 70,
+        "fp": 0,
+        "fn": 4
+      },
+      "flagged": 6,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "statistical"
+      ]
+    },
+    {
+      "method": "isolation_forest",
+      "mode": "isolation_forest",
+      "status": "evaluated",
+      "accuracy": 92.5,
+      "precision": 75.0,
+      "recall": 60.0,
+      "false_positives": 2,
+      "fpr": 2.857,
+      "runtime_ms": 1239.51,
+      "peak_memory_kb": 607.962,
+      "confusion_matrix": {
+        "tp": 6,
+        "tn": 68,
+        "fp": 2,
+        "fn": 4
+      },
+      "flagged": 8,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "isolation_forest"
+      ]
+    },
+    {
+      "method": "lof",
+      "mode": "lof",
+      "status": "evaluated",
+      "accuracy": 92.5,
+      "precision": 75.0,
+      "recall": 60.0,
+      "false_positives": 2,
+      "fpr": 2.857,
+      "runtime_ms": 90.189,
+      "peak_memory_kb": 591.121,
+      "confusion_matrix": {
+        "tp": 6,
+        "tn": 68,
+        "fp": 2,
+        "fn": 4
+      },
+      "flagged": 8,
+      "unsupported_claims": 0,
+      "methods_used": [
+        "lof"
+      ]
+    }
+  ],
+  "retrieval": {
+    "queries": 20,
+    "k": 5,
+    "recall_at_k": 100.0,
+    "mrr": 1.0,
+    "unsupported_claims": 0,
+    "abstention_verified": true,
+    "runtime_ms": 302.644,
+    "rows": [
+      {
+        "question": "Find file record zxref00001",
+        "relevant": [
+          "SYN-EVID-0001:record:1"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:1",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00002",
+        "relevant": [
+          "SYN-EVID-0001:record:2"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:2",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00003",
+        "relevant": [
+          "SYN-EVID-0001:record:3"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:3",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00004",
+        "relevant": [
+          "SYN-EVID-0001:record:4"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:4",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00005",
+        "relevant": [
+          "SYN-EVID-0001:record:5"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:5",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00006",
+        "relevant": [
+          "SYN-EVID-0001:record:6"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:6",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00007",
+        "relevant": [
+          "SYN-EVID-0001:record:7"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:7",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00008",
+        "relevant": [
+          "SYN-EVID-0001:record:8"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:8",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00009",
+        "relevant": [
+          "SYN-EVID-0001:record:9"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:9",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00010",
+        "relevant": [
+          "SYN-EVID-0001:record:10"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:10",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00011",
+        "relevant": [
+          "SYN-EVID-0001:record:11"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:11",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00012",
+        "relevant": [
+          "SYN-EVID-0001:record:12"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:12",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00017",
+        "relevant": [
+          "SYN-EVID-0001:record:17"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:17",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00025",
+        "relevant": [
+          "SYN-EVID-0001:record:25"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:25",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00033",
+        "relevant": [
+          "SYN-EVID-0001:record:33"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:33",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00041",
+        "relevant": [
+          "SYN-EVID-0001:record:41"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:41",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00049",
+        "relevant": [
+          "SYN-EVID-0001:record:49"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:49",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00057",
+        "relevant": [
+          "SYN-EVID-0001:record:57"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:57",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00065",
+        "relevant": [
+          "SYN-EVID-0001:record:65"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:65",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00073",
+        "relevant": [
+          "SYN-EVID-0001:record:73"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:73",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    ],
+    "limitation": "Labels are explicit unique lexical references in synthetic records; not a general semantic retrieval benchmark."
+  },
+  "retrieval_quality": {
+    "queries": 20,
+    "k": 5,
+    "recall_at_k": 100.0,
+    "mrr": 1.0,
+    "unsupported_claims": 0,
+    "abstention_verified": true,
+    "runtime_ms": 302.644,
+    "rows": [
+      {
+        "question": "Find file record zxref00001",
+        "relevant": [
+          "SYN-EVID-0001:record:1"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:1",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00002",
+        "relevant": [
+          "SYN-EVID-0001:record:2"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:2",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00003",
+        "relevant": [
+          "SYN-EVID-0001:record:3"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:3",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00004",
+        "relevant": [
+          "SYN-EVID-0001:record:4"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:4",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00005",
+        "relevant": [
+          "SYN-EVID-0001:record:5"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:5",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00006",
+        "relevant": [
+          "SYN-EVID-0001:record:6"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:6",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00007",
+        "relevant": [
+          "SYN-EVID-0001:record:7"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:7",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00008",
+        "relevant": [
+          "SYN-EVID-0001:record:8"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:8",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00009",
+        "relevant": [
+          "SYN-EVID-0001:record:9"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:9",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00010",
+        "relevant": [
+          "SYN-EVID-0001:record:10"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:10",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00011",
+        "relevant": [
+          "SYN-EVID-0001:record:11"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:11",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "ابحث عن ملف zxref00012",
+        "relevant": [
+          "SYN-EVID-0001:record:12"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:12",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00017",
+        "relevant": [
+          "SYN-EVID-0001:record:17"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:17",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00025",
+        "relevant": [
+          "SYN-EVID-0001:record:25"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:25",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00033",
+        "relevant": [
+          "SYN-EVID-0001:record:33"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:33",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00041",
+        "relevant": [
+          "SYN-EVID-0001:record:41"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:41",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00049",
+        "relevant": [
+          "SYN-EVID-0001:record:49"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:49",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00057",
+        "relevant": [
+          "SYN-EVID-0001:record:57"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:57",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00065",
+        "relevant": [
+          "SYN-EVID-0001:record:65"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:65",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      },
+      {
+        "question": "Find file record zxref00073",
+        "relevant": [
+          "SYN-EVID-0001:record:73"
+        ],
+        "retrieved": [
+          "SYN-EVID-0001:record:73",
+          "SYN-EVID-0001:record:13",
+          "SYN-EVID-0001:record:15",
+          "SYN-EVID-0001:record:19",
+          "SYN-EVID-0001:record:24"
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0
+      }
+    ],
+    "limitation": "Labels are explicit unique lexical references in synthetic records; not a general semantic retrieval benchmark."
+  },
+  "unsupported_claims": 0,
+  "class_balance": {
+    "positive": 10,
+    "negative": 70
+  },
+  "ai_enabled": false,
+  "engine_version": "1.0.0",
+  "methods_available": [
+    "rule",
+    "statistical",
+    "isolation_forest",
+    "lof",
+    "all"
+  ],
+  "methodology": "Ground-truth labels evaluated after analysis; no label used by predictor. Same fictional numeric records used for all available methods.",
+  "limitations": [
+    "Synthetic corpus, overlapping assumed patterns and uncalibrated scores: no real forensic effectiveness established.",
+    "Retrieval queries exploit known fictional lexical reference terms; measure Recall@5 and reciprocal rank, not independent semantic reasoning.",
+    "Unsupported claims count checks structural citation references only; not actual meaning, factual truth or expert correctness.",
+    "Runtime from perf_counter; peak memory from tracemalloc incremental Python allocations, not GPU or whole-process RSS.",
+    "Methods unavailable or insufficient cohorts are reported without invented estimates."
+  ]
+}
